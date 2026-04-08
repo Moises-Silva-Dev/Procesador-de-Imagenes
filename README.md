@@ -2,8 +2,7 @@
 
 Este es un proyecto desarrollado en Python que utiliza Inteligencia Artificial para **eliminar el fondo** de imágenes o **cambiarlo por un color sólido** de forma automática. Permite trabajar con imágenes individuales o procesar carpetas completas (procesamiento por lotes).
 
-<img width="1085" height="770" alt="image" src="https://github.com/user-attachments/assets/1417a4eb-81a9-4ee1-9d0b-3d72e7f4bfa8" />
-
+<img width="1085" height="770" alt="Captura de pantalla 2026-04-08 153211" src="https://github.com/user-attachments/assets/f05addb9-8c08-4895-99bb-73313810d5b4" />
 
 ## ✨ Características
 
